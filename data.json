@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T08:26:13+00:00",
+  "updatedAt": "2026-12-01T10:25:48+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1605,6 +1605,32 @@
           "date": "2026-11-30",
           "time": "08:02",
           "text": "通过筛选，收到完成若干任务的邀请"
+        }
+      ]
+    },
+    {
+      "id": "stace-gpm-2027",
+      "company": "Stace",
+      "role": "Graduate Project Manager – 2027 Graduate Scheme（London，Factorial 326319）",
+      "city": "London",
+      "channel": "官网",
+      "applied": "2026-12-01",
+      "stage": "已投递",
+      "next": "",
+      "nextDate": "",
+      "nextTime": "",
+      "updated": "2026-12-01",
+      "notes": "12/1 约 10:25 GMT 经 Factorial 投递成功（确认页 Thank you! Your application has been submitted correctly. We will be in touch with you shortly.）。上传简历，求职信粘贴在文本框。渠道填 Graduate job board (e.g. Prospects, Gradcracker, Bright Network)；讲座/招聘会两道必填题选 Other，并写 N/A - heard about the role via Bright Network。Disability Confident 和性别都填不愿透露，未加入人才库。表单无签证问题。无账号。",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "time": "09:20",
+          "text": "首次填写因浏览器被其他任务占用未提交"
+        },
+        {
+          "date": "2026-12-01",
+          "time": "10:25",
+          "text": "Factorial 投递成功"
         }
       ]
     }
