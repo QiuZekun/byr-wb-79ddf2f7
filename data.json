@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T12:30:58+00:00",
+  "updatedAt": "2026-12-01T12:34:08+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1803,11 +1803,11 @@
       "role": "Graduate Programme – London Market Claims（Claims Adjuster & Claims Operations Assistant，ref 1756524）",
       "city": "London",
       "deadline": "2027-01-08",
-      "status": "待确认",
-      "notes": "11/24 通过公司招聘页（Sanctuary Graduates）找到：两年制项目，2027年9月入职，要求 2:2 以上。简短报名表，未填写未提交。待 Byr 确认必填单选题「Right to work」（6个选项）。11/24 约17:35 GMT 已微信询问。",
+      "status": "已投递",
+      "notes": "12/01 12:3x GMT 经 Sanctuary Graduates 提交。Right to work 选「I hold a Student/Graduate visa」（Byr 确认有工作权限）。页面显示 Application received，等待顾问联系。",
       "nextStep": {
-        "action": "等 Byr 确认 Right to work 选项后提交",
-        "due": "2027-01-08"
+        "action": "留意邮件，等顾问联系",
+        "due": ""
       }
     },
     {
