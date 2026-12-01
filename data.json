@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T12:27:14+00:00",
+  "updatedAt": "2026-12-01T12:30:58+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1816,10 +1816,10 @@
       "role": "2027 Intern – Sports and Marketing Partnerships（伦敦，£32,000 按比例，R173218）",
       "city": "London",
       "deadline": "",
-      "status": "待确认",
-      "notes": "11/25 经 Bright Network 找到，滚动截止。已填到第4步（Guest apply），未提交：等 Byr 确认工作身份选项、签证说明文字、能否按岗位日期实习、毕业年份。微信发送暂时失败，已排队重发。",
+      "status": "已跳过",
+      "notes": "11/25 经 Bright Network 找到。12/01 Byr 回复了第4步答案，但岗位已从 Adobe 招聘网站下架（搜索不到、链接404），未提交。同批仍开放：Marketing Operations R173217、Marketing Research & Insights Assistant R173219，等 Byr 决定是否申请。",
       "nextStep": {
-        "action": "等 Byr 回复第4步几题后提交",
+        "action": "等 Byr 决定是否改投 R173217/R173219",
         "due": ""
       }
     },
