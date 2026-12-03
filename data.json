@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T14:25:03+00:00",
+  "updatedAt": "2026-12-03T13:27:32+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1852,6 +1852,19 @@
       "nextStep": {
         "action": "等 Byr 确认两道工作身份题后提交",
         "due": "2026-11-30"
+      }
+    },
+    {
+      "id": "chubb-icap-2027",
+      "company": "Chubb",
+      "role": "International Chubb Associate Program（iCAP，2年核保培训生项目，Oracle job 37539）",
+      "city": "London",
+      "deadline": "",
+      "status": "待确认",
+      "notes": "12/03 经 Bright Network 找到（12/01 发布，任何专业可申请，数学要求低）。职位页未写入职日期（Bright Network 标题为 2027）。12/03 已用游客邮箱方式开始申请，第1步联系信息已填，停在第2步 Application Questions，未提交：等 Byr 确认「是否有欧盟工作权利」和「是否为公民或以其他方式获准在该国工作」两道题。",
+      "nextStep": {
+        "action": "等 Byr 回复两道工作身份题后提交",
+        "due": ""
       }
     }
   ],
