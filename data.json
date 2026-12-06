@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T13:32:03+00:00",
+  "updatedAt": "2026-12-06T17:27:22+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1878,6 +1878,19 @@
       "nextStep": {
         "action": "等 Byr 确认工作身份选项后提交",
         "due": "2027-01-31"
+      }
+    },
+    {
+      "id": "pg-junior-buyer-r154922",
+      "company": "Procter & Gamble (P&G)",
+      "role": "Junior Buyer（Influencer/Brand Building Purchases，Workday R000154922）",
+      "city": "Weybridge",
+      "deadline": "",
+      "status": "待确认",
+      "notes": "12/06 经 Gradcracker 找到：入门级岗位，英国总部 Weybridge（Waterloo 通勤），年薪 £45,000，滚动招聘，广告写明会在现有签证到期后提供担保，无驾照要求；入职日期广告未写。Workday 已建账号，填到第 4/6 步，未提交。待 Byr 确认：①入职时英国工作身份（拟选「非英/爱公民，但届时持有允许在英国工作的签证/许可」）；②11–16 岁主要就读学校类型（拟选「在英国以外上学」）。",
+      "nextStep": {
+        "action": "等 Byr 确认工作身份和学校类型后提交",
+        "due": ""
       }
     }
   ],
