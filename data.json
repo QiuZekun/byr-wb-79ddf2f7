@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T13:27:32+00:00",
+  "updatedAt": "2026-12-06T13:32:03+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1865,6 +1865,19 @@
       "nextStep": {
         "action": "等 Byr 回复两道工作身份题后提交",
         "due": ""
+      }
+    },
+    {
+      "id": "ocu-bd-work-winning-2027",
+      "company": "OCU Group",
+      "role": "Business Development and Work Winning Graduate 2027（Pinpoint，Borehamwood）",
+      "city": "Borehamwood",
+      "deadline": "2027-01-31",
+      "status": "待确认",
+      "notes": "12/06 经 Gradcracker 找到：两年管培，地点 Borehamwood（也可 Stockport，已注明意向 Borehamwood），截止 2027-01-31。广告无驾照要求。Pinpoint 表单已部分填写（姓名、邮箱、电话、地址、简历、个人陈述提到 Borehamwood 和 Gradcracker），未提交。待 Byr 选择「Which option best describes your right to work in the UK?」多选项（含 Student visa with work permission、Graduate Visa 等）。另一必问题「Do you have a valid UK driving licence or do you plan on obtaining one before you start?」拟按已确认「无驾照且不打算考」填 No。",
+      "nextStep": {
+        "action": "等 Byr 确认工作身份选项后提交",
+        "due": "2027-01-31"
       }
     }
   ],
