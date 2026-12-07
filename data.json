@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:16:19+00:00",
+  "updatedAt": "2026-12-07T20:11:03+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1813,7 +1813,7 @@
       "city": "London",
       "deadline": "",
       "status": "待确认",
-      "notes": "11/22 找到：2027年9月入职，薪资最高约 £34,428，滚动招聘，免注册申请（jobs.better.org.uk），尚未填写也未提交。待 Byr 选择签证题「Please select your entitlement to work in the UK」（6个选项：Right to Abode / UK Resident、Visa showing right to work、EU/EEA/Swiss、Student Visa、I am seeking sponsorship、None of the above）。11/22 约17:25 GMT 已微信询问。 12/1 12:25 GMT Byr 回复签证题选 Student Visa（表单无单独担保题）。表单页 jobs.better.org.uk/job/trainee-leisure-manager-london-6058216/apply 无需注册，未填写未提交；待确认刑事记录/GLL 工作史填 No 及4道必答短文（起草 or 自写），已微信询问。",
+      "notes": "11/22 找到：2027年9月入职，薪资最高约 £34,428，滚动招聘，免注册申请（jobs.better.org.uk），尚未填写也未提交。待 Byr 选择签证题「Please select your entitlement to work in the UK」（6个选项：Right to Abode / UK Resident、Visa showing right to work、EU/EEA/Swiss、Student Visa、I am seeking sponsorship、None of the above）。11/22 约17:25 GMT 已微信询问。 12/1 12:25 GMT Byr 回复签证题选 Student Visa（表单无单独担保题）。表单页 jobs.better.org.uk/job/trainee-leisure-manager-london-6058216/apply 无需注册，未填写未提交；待确认刑事记录/GLL 工作史填 No 及4道必答短文（起草 or 自写），已微信询问。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第1条对应 GLL：刑事记录/GLL 工作史填 No（推断，待核对）。4道短文（起草或自写）仍未回复，未提交。",
       "nextStep": {
         "action": "等 Byr 确认刑事记录/GLL 工作史填 No 及短文方式后填写提交"
       }
@@ -1873,7 +1873,7 @@
       "city": "London",
       "deadline": "2027-01-03",
       "status": "待确认",
-      "notes": "11/25 经 Indeed UK 找到，2027年9月入职，Chiswick 混合办公（每周2天到岗），薪资未写。已建 Workday 账号并填完个人信息、上传简历，停在 Application Questions 1/2，未提交：等 Byr 确认工作签证选项（3选1）和 Current salary 填 0。",
+      "notes": "11/25 经 Indeed UK 找到，2027年9月入职，Chiswick 混合办公（每周2天到岗），薪资未写。已建 Workday 账号并填完个人信息、上传简历，停在 Application Questions 1/2，未提交：等 Byr 确认工作签证选项（3选1）和 Current salary 填 0。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第2条对应 QVC 签证题：选「authorised to work for any employer」（推断，待核对）。Current salary 按已确认默认填 0。未提交。",
       "nextStep": {
         "action": "等 Byr 回复签证选项和当前薪资后提交",
         "due": ""
@@ -1899,7 +1899,7 @@
       "city": "London",
       "deadline": "",
       "status": "待确认",
-      "notes": "12/03 经 Bright Network 找到（12/01 发布，任何专业可申请，数学要求低）。职位页未写入职日期（Bright Network 标题为 2027）。12/03 已用游客邮箱方式开始申请，第1步联系信息已填，停在第2步 Application Questions，未提交：等 Byr 确认「是否有欧盟工作权利」和「是否为公民或以其他方式获准在该国工作」两道题。",
+      "notes": "12/03 经 Bright Network 找到（12/01 发布，任何专业可申请，数学要求低）。职位页未写入职日期（Bright Network 标题为 2027）。12/03 已用游客邮箱方式开始申请，第1步联系信息已填，停在第2步 Application Questions，未提交：等 Byr 确认「是否有欧盟工作权利」和「是否为公民或以其他方式获准在该国工作」两道题。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第3条对应 Chubb，但「有权工作」未区分欧盟工作权利与英国（职位所在国）工作权利两道题，仍待核对，未提交。",
       "nextStep": {
         "action": "等 Byr 回复两道工作身份题后提交",
         "due": ""
@@ -1912,7 +1912,7 @@
       "city": "Borehamwood",
       "deadline": "2027-01-31",
       "status": "待确认",
-      "notes": "12/06 经 Gradcracker 找到：两年管培，地点 Borehamwood（也可 Stockport，已注明意向 Borehamwood），截止 2027-01-31。广告无驾照要求。Pinpoint 表单已部分填写（姓名、邮箱、电话、地址、简历、个人陈述提到 Borehamwood 和 Gradcracker），未提交。待 Byr 选择「Which option best describes your right to work in the UK?」多选项（含 Student visa with work permission、Graduate Visa 等）。另一必问题「Do you have a valid UK driving licence or do you plan on obtaining one before you start?」拟按已确认「无驾照且不打算考」填 No。",
+      "notes": "12/06 经 Gradcracker 找到：两年管培，地点 Borehamwood（也可 Stockport，已注明意向 Borehamwood），截止 2027-01-31。广告无驾照要求。Pinpoint 表单已部分填写（姓名、邮箱、电话、地址、简历、个人陈述提到 Borehamwood 和 Gradcracker），未提交。待 Byr 选择「Which option best describes your right to work in the UK?」多选项（含 Student visa with work permission、Graduate Visa 等）。另一必问题「Do you have a valid UK driving licence or do you plan on obtaining one before you start?」拟按已确认「无驾照且不打算考」填 No。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第4条对应 OCU：工作权利选项选 Graduate Visa（推断，待核对）。驾照题按已确认填 No。未提交。",
       "nextStep": {
         "action": "等 Byr 确认工作身份选项后提交",
         "due": "2027-01-31"
@@ -1925,7 +1925,7 @@
       "city": "Weybridge",
       "deadline": "",
       "status": "待确认",
-      "notes": "12/06 经 Gradcracker 找到：入门级岗位，英国总部 Weybridge（Waterloo 通勤），年薪 £45,000，滚动招聘，广告写明会在现有签证到期后提供担保，无驾照要求；入职日期广告未写。Workday 已建账号，填到第 4/6 步，未提交。待 Byr 确认：①入职时英国工作身份（拟选「非英/爱公民，但届时持有允许在英国工作的签证/许可」）；②11–16 岁主要就读学校类型（拟选「在英国以外上学」）。",
+      "notes": "12/06 经 Gradcracker 找到：入门级岗位，英国总部 Weybridge（Waterloo 通勤），年薪 £45,000，滚动招聘，广告写明会在现有签证到期后提供担保，无驾照要求；入职日期广告未写。Workday 已建账号，填到第 4/6 步，未提交。待 Byr 确认：①入职时英国工作身份（拟选「非英/爱公民，但届时持有允许在英国工作的签证/许可」）；②11–16 岁主要就读学校类型（拟选「在英国以外上学」）。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第5条对应 P&G：入职时工作身份为 Graduate Visa（推断，待核对）。11–16岁学校类型仍未回复，未提交。",
       "nextStep": {
         "action": "等 Byr 确认工作身份和学校类型后提交",
         "due": ""
