@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T13:24:11+00:00",
+  "updatedAt": "2026-12-07T14:27:20+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1489,12 +1489,12 @@
       "city": "London",
       "channel": "招聘平台",
       "applied": "2026-11-17",
-      "stage": "测评/笔试",
-      "next": "完成 Ofcom 综合测评（Online Assessment and Video Interview，约45分钟至1小时，可中途退出再续）",
-      "nextDate": "2026-11-27",
-      "nextTime": "09:47",
-      "updated": "2026-11-17",
-      "notes": "11/17 约 09:46（英国时间 GMT）通过 Bright Network AmberTrack 提交成功。岗位开始时的 Right to Work 按 Byr 确认选了 Graduate Visa。提交后 My Account 显示 “Your blended assessment is ready for you to complete”。11/17 09:47 收到 Bright Network 邮件，邀请完成 Online Assessment and Video Interview（综合测评，约45分钟至1小时，可中途退出再续）；自本邮件日起 10 天内完成，截止约 11/27 09:47 GMT。登录 https://brightnetwork.ambertrack.co.uk/ofcom2027/CandidateLogin.aspx 。申请表中有简历未记载的 A-level 记录：A-level Mathematics、A-level Business，Non UK Other，成绩 A，UCAS 144，待 Byr 确认是否属实。",
+      "stage": "未通过",
+      "next": "",
+      "nextDate": "",
+      "nextTime": "",
+      "updated": "2026-12-07",
+      "notes": "11/17 约 09:46（英国时间 GMT）通过 Bright Network AmberTrack 提交成功。岗位开始时的 Right to Work 按 Byr 确认选了 Graduate Visa。提交后 My Account 显示 “Your blended assessment is ready for you to complete”。11/17 09:47 收到 Bright Network 邮件，邀请完成 Online Assessment and Video Interview（综合测评，约45分钟至1小时，可中途退出再续）；自本邮件日起 10 天内完成，截止约 11/27 09:47 GMT。登录 https://brightnetwork.ambertrack.co.uk/ofcom2027/CandidateLogin.aspx 。申请表中有简历未记载的 A-level 记录：A-level Mathematics、A-level Business，Non UK Other，成绩 A，UCAS 144，待 Byr 确认是否属实。 12/7 14:15 收到 Bright Network 邮件：因未在10天时限内完成测评，申请已被撤回。邮件称若情况有变且筛选尚未开始，可能仍可恢复测评（剩余时间可能短于标准10天）；筛选已开始则无法恢复。",
       "history": [
         {
           "date": "2026-11-17",
@@ -1505,6 +1505,11 @@
           "date": "2026-11-17",
           "time": "09:47",
           "text": "收到综合测评（Online Assessment and Video Interview）邀请，10天内完成，截止约 11/27 09:47 GMT"
+        },
+        {
+          "date": "2026-12-07",
+          "time": "14:15",
+          "text": "Bright Network 邮件通知：未在10天时限内完成测评，申请已被撤回；若筛选尚未开始，可能仍可恢复测评"
         }
       ]
     },
