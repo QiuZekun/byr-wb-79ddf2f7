@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T14:27:20+00:00",
+  "updatedAt": "2026-12-07T16:16:19+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -441,12 +441,19 @@
       "city": "London（Lacon House）",
       "channel": "官网",
       "applied": "2026-10-18",
-      "stage": "已投递",
+      "stage": "未通过",
       "next": "",
       "nextDate": "",
       "nextTime": "",
-      "updated": "2026-10-18",
-      "notes": ""
+      "updated": "2026-12-07",
+      "notes": "12/07 15:42 收到拒信：未进入下一阶段，不提供个别反馈",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "time": "15:42",
+          "text": "收到拒信，申请未进入下一阶段"
+        }
+      ]
     },
     {
       "id": "tb",
