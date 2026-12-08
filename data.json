@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T10:06:36+00:00",
+  "updatedAt": "2026-12-08T10:18:06+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1663,17 +1663,22 @@
       "city": "London",
       "channel": "官网",
       "applied": "2026-12-07",
-      "stage": "已投递",
+      "stage": "未通过",
       "next": "",
       "nextDate": "",
       "nextTime": "",
-      "updated": "2026-12-07",
-      "notes": "12/7 约 09:20 GMT 经 Wayfair Avature 官网投递成功（确认页 Thank you for applying. Your application has been received. We will reach out to you shortly with next steps.）。年薪 £26,437，广告未写入职日期，可入职日期填 2027-07-01。是否有权在英国工作选 Yes，现在或将来需要担保选 Yes。上传简历，当前身份填 UCL MSc Digital Innovation 学生。无账号。",
+      "updated": "2026-12-08",
+      "notes": "12/7 约 09:20 GMT 经 Wayfair Avature 官网投递成功（确认页 Thank you for applying. Your application has been received. We will reach out to you shortly with next steps.）。年薪 £26,437，广告未写入职日期，可入职日期填 2027-07-01。是否有权在英国工作选 Yes，现在或将来需要担保选 Yes。上传简历，当前身份填 UCL MSc Digital Innovation 学生。无账号。 12/8 09:21 GMT 收到 Wayfair 拒信：将推进其他候选人（moving forward with other candidates），未提及其他安排。",
       "history": [
         {
           "date": "2026-12-07",
           "time": "09:20",
           "text": "Wayfair Avature 投递成功"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "09:21",
+          "text": "收到拒信：Wayfair 将推进其他候选人"
         }
       ]
     },
