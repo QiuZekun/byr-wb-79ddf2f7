@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T09:25:37+00:00",
+  "updatedAt": "2026-12-08T10:06:36+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1676,6 +1676,32 @@
           "text": "Wayfair Avature 投递成功"
         }
       ]
+    },
+    {
+      "id": "gll-trainee-leisure-manager-2027",
+      "company": "GLL (Better)",
+      "role": "Trainee Leisure Manager London（Graduate Trainee Manager，2027年9月入职，职位编号 262455）",
+      "city": "London",
+      "channel": "官网",
+      "applied": "2026-12-08",
+      "stage": "已投递",
+      "next": "等公司回复",
+      "nextDate": "",
+      "nextTime": "",
+      "updated": "2026-12-08",
+      "notes": "11/22 找到：2027年9月入职，薪资最高约 £34,428，滚动招聘，免注册申请（jobs.better.org.uk），尚未填写也未提交。待 Byr 选择签证题「Please select your entitlement to work in the UK」（6个选项：Right to Abode / UK Resident、Visa showing right to work、EU/EEA/Swiss、Student Visa、I am seeking sponsorship、None of the above）。11/22 约17:25 GMT 已微信询问。 12/1 12:25 GMT Byr 回复签证题选 Student Visa（表单无单独担保题）。表单页 jobs.better.org.uk/job/trainee-leisure-manager-london-6058216/apply 无需注册，未填写未提交；待确认刑事记录/GLL 工作史填 No 及4道必答短文（起草 or 自写），已微信询问。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第1条对应 GLL：刑事记录/GLL 工作史填 No（推断，待核对）。4道短文（起草或自写）仍未回复，未提交。 12/8 09:10 GMT Byr 微信回复「gll的短文你先起草 chubb否」：4道必答短文由我先起草。12/8 09:30 GMT 已按简历和GLL职位页起草4道短文（草稿 /workspace/byr-inbound-1208/gll-essays-draft.txt）并微信发给 Byr 审阅，未提交。 12/8 10:01 GMT Byr 微信回复「没问题」，视为同意按已发的4道短文草稿提交。12/8 约 10:05 GMT 游客方式提交成功，确认页 “Your application has been sent — Thank you for applying for Trainee Leisure Manager London. We have just sent you an email with information to complete your account!” 签证题选 4. Student Visa；刑事记录 No；背景调查同意 Yes；近5年在 GLL 工作过 No；认识 GLL 员工留空；学历选 2:1 sport or business；意向地点 London；已上传简历。页面无单独隐私勾选框，点 Apply 即表示同意。",
+      "history": [
+        {
+          "date": "2026-12-08",
+          "time": "10:01",
+          "text": "Byr 微信回复「没问题」，同意按草稿提交4道短文"
+        },
+        {
+          "date": "2026-12-08",
+          "time": "10:05",
+          "text": "官网游客投递成功，确认页 Your application has been sent"
+        }
+      ]
     }
   ],
   "plans": [
@@ -1804,18 +1830,6 @@
       "nextStep": {
         "action": "签证题填 Yes，继续填四道短文并提交",
         "due": "2026-12-02"
-      }
-    },
-    {
-      "id": "gll-trainee-leisure-manager-2027",
-      "company": "GLL (Better)",
-      "role": "Trainee Leisure Manager London（Graduate Trainee Manager，2027年9月入职，职位编号 262455）",
-      "city": "London",
-      "deadline": "",
-      "status": "待确认",
-      "notes": "11/22 找到：2027年9月入职，薪资最高约 £34,428，滚动招聘，免注册申请（jobs.better.org.uk），尚未填写也未提交。待 Byr 选择签证题「Please select your entitlement to work in the UK」（6个选项：Right to Abode / UK Resident、Visa showing right to work、EU/EEA/Swiss、Student Visa、I am seeking sponsorship、None of the above）。11/22 约17:25 GMT 已微信询问。 12/1 12:25 GMT Byr 回复签证题选 Student Visa（表单无单独担保题）。表单页 jobs.better.org.uk/job/trainee-leisure-manager-london-6058216/apply 无需注册，未填写未提交；待确认刑事记录/GLL 工作史填 No 及4道必答短文（起草 or 自写），已微信询问。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第1条对应 GLL：刑事记录/GLL 工作史填 No（推断，待核对）。4道短文（起草或自写）仍未回复，未提交。 12/8 09:10 GMT Byr 微信回复「gll的短文你先起草 chubb否」：4道必答短文由我先起草。12/8 09:30 GMT 已按简历和GLL职位页起草4道短文（草稿 /workspace/byr-inbound-1208/gll-essays-draft.txt）并微信发给 Byr 审阅，未提交。",
-      "nextStep": {
-        "action": "等 Byr 审阅4道短文草稿后填写提交"
       }
     },
     {
