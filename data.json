@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T20:11:03+00:00",
+  "updatedAt": "2026-12-08T09:25:37+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1813,9 +1813,9 @@
       "city": "London",
       "deadline": "",
       "status": "待确认",
-      "notes": "11/22 找到：2027年9月入职，薪资最高约 £34,428，滚动招聘，免注册申请（jobs.better.org.uk），尚未填写也未提交。待 Byr 选择签证题「Please select your entitlement to work in the UK」（6个选项：Right to Abode / UK Resident、Visa showing right to work、EU/EEA/Swiss、Student Visa、I am seeking sponsorship、None of the above）。11/22 约17:25 GMT 已微信询问。 12/1 12:25 GMT Byr 回复签证题选 Student Visa（表单无单独担保题）。表单页 jobs.better.org.uk/job/trainee-leisure-manager-london-6058216/apply 无需注册，未填写未提交；待确认刑事记录/GLL 工作史填 No 及4道必答短文（起草 or 自写），已微信询问。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第1条对应 GLL：刑事记录/GLL 工作史填 No（推断，待核对）。4道短文（起草或自写）仍未回复，未提交。",
+      "notes": "11/22 找到：2027年9月入职，薪资最高约 £34,428，滚动招聘，免注册申请（jobs.better.org.uk），尚未填写也未提交。待 Byr 选择签证题「Please select your entitlement to work in the UK」（6个选项：Right to Abode / UK Resident、Visa showing right to work、EU/EEA/Swiss、Student Visa、I am seeking sponsorship、None of the above）。11/22 约17:25 GMT 已微信询问。 12/1 12:25 GMT Byr 回复签证题选 Student Visa（表单无单独担保题）。表单页 jobs.better.org.uk/job/trainee-leisure-manager-london-6058216/apply 无需注册，未填写未提交；待确认刑事记录/GLL 工作史填 No 及4道必答短文（起草 or 自写），已微信询问。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第1条对应 GLL：刑事记录/GLL 工作史填 No（推断，待核对）。4道短文（起草或自写）仍未回复，未提交。 12/8 09:10 GMT Byr 微信回复「gll的短文你先起草 chubb否」：4道必答短文由我先起草。12/8 09:30 GMT 已按简历和GLL职位页起草4道短文（草稿 /workspace/byr-inbound-1208/gll-essays-draft.txt）并微信发给 Byr 审阅，未提交。",
       "nextStep": {
-        "action": "等 Byr 确认刑事记录/GLL 工作史填 No 及短文方式后填写提交"
+        "action": "等 Byr 审阅4道短文草稿后填写提交"
       }
     },
     {
@@ -1899,10 +1899,9 @@
       "city": "London",
       "deadline": "",
       "status": "待确认",
-      "notes": "12/03 经 Bright Network 找到（12/01 发布，任何专业可申请，数学要求低）。职位页未写入职日期（Bright Network 标题为 2027）。12/03 已用游客邮箱方式开始申请，第1步联系信息已填，停在第2步 Application Questions，未提交：等 Byr 确认「是否有欧盟工作权利」和「是否为公民或以其他方式获准在该国工作」两道题。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第3条对应 Chubb，但「有权工作」未区分欧盟工作权利与英国（职位所在国）工作权利两道题，仍待核对，未提交。",
+      "notes": "12/03 经 Bright Network 找到（12/01 发布，任何专业可申请，数学要求低）。职位页未写入职日期（Bright Network 标题为 2027）。12/03 已用游客邮箱方式开始申请，第1步联系信息已填，停在第2步 Application Questions，未提交：等 Byr 确认「是否有欧盟工作权利」和「是否为公民或以其他方式获准在该国工作」两道题。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第3条对应 Chubb，但「有权工作」未区分欧盟工作权利与英国（职位所在国）工作权利两道题，仍待核对，未提交。 12/8 09:10 GMT Byr 微信回复「gll的短文你先起草 chubb否」：「chubb否」按12/7晚追问理解为「Do you have a right to work in the EU?」= No。另一道「是否为公民或以其他方式获准在该职位所在国工作」仍未单独确认，未提交。",
       "nextStep": {
-        "action": "等 Byr 回复两道工作身份题后提交",
-        "due": ""
+        "action": "欧盟工作权利题按 Byr 回复填 No；等确认职位所在国工作权利题后提交"
       }
     },
     {
