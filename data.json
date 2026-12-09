@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T10:18:06+00:00",
+  "updatedAt": "2026-12-09T13:24:41+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1947,6 +1947,18 @@
       "nextStep": {
         "action": "等 Byr 确认工作身份和学校类型后提交",
         "due": ""
+      }
+    },
+    {
+      "id": "cfc-intern-2027",
+      "company": "CFC Underwriting",
+      "role": "CFC Summer Internship 2027（9周带薪暑期实习，Bright Network 504714，Pinpoint 申请）",
+      "city": "London",
+      "deadline": "2027-01-04",
+      "status": "待确认",
+      "notes": "12/09 经 Bright Network 找到（伦敦办公室全职到岗，带薪，面向在读至最后一年学生，未写签证要求）。12/09 已在 CFC Pinpoint 填好姓名、邮箱、电话并上传 CV，未提交：等 Byr 确认两道必答题——「Do you have the right to work in the job's location?」和「能否在 2027 年 6–8 月投入 9 周」（她的可入职时间是 2027 年 7 月起）。提交后流程：在线测评 → 短视频 → 2027 年初伦敦线下测评日。",
+      "nextStep": {
+        "action": "等 Byr 确认工作权利题和 6–8 月 9 周时间后提交"
       }
     }
   ],
