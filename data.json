@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T13:24:41+00:00",
+  "updatedAt": "2026-12-09T19:25:17+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1590,17 +1590,22 @@
       "city": "London",
       "channel": "官网",
       "applied": "2026-11-25",
-      "stage": "已投递",
-      "next": "等公司回复",
+      "stage": "未通过",
+      "next": "",
       "nextDate": "",
       "nextTime": "",
-      "updated": "2026-11-25",
-      "notes": "通过 Ashby 访客表单提交（经 GradFind 找到）；确认页 “Success. You're all set - we've got your application.” 期望薪资 £30,000，2027年7月可入职，将来需要担保。岗位未写明入职日期。",
+      "updated": "2026-12-09",
+      "notes": "通过 Ashby 访客表单提交（经 GradFind 找到）；确认页 “Success. You're all set - we've got your application.” 期望薪资 £30,000，2027年7月可入职，将来需要担保。岗位未写明入职日期。 12/9 19:15 GMT 收到 Trading 212 拒信（Ashby）：已审阅简历，决定推进其他更匹配该岗位要求的候选人；未进入面试。公司要求 6 个月内不要再次申请类似岗位。",
       "history": [
         {
           "date": "2026-11-25",
           "time": "17:45",
           "text": "Ashby 提交成功"
+        },
+        {
+          "date": "2026-12-09",
+          "time": "19:15",
+          "text": "收到拒信：Trading 212 已审阅简历，将推进其他候选人（未进入面试）"
         }
       ]
     },
