@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T20:24:39+00:00",
+  "updatedAt": "2026-12-10T13:29:47+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1969,6 +1969,19 @@
       "notes": "12/09 经 Bright Network 找到（伦敦办公室全职到岗，带薪，面向在读至最后一年学生，未写签证要求）。12/09 已在 CFC Pinpoint 填好姓名、邮箱、电话并上传 CV，未提交：等 Byr 确认两道必答题——「Do you have the right to work in the job's location?」和「能否在 2027 年 6–8 月投入 9 周」（她的可入职时间是 2027 年 7 月起）。提交后流程：在线测评 → 短视频 → 2027 年初伦敦线下测评日。",
       "nextStep": {
         "action": "等 Byr 确认工作权利题和 6–8 月 9 周时间后提交"
+      }
+    },
+    {
+      "id": "harrods-supply-chain-2027",
+      "company": "Harrods",
+      "role": "Supply Chain Graduate 2027（Workday VAC-57269，12 个月轮岗：库存运营/供应链/物流）",
+      "city": "London",
+      "deadline": "2026-12-20",
+      "status": "待确认",
+      "notes": "12/10 经 Bright Network 找到（Knightsbridge 为主，常去 Hammersmith 和 Thatcham 仓库；2027 年 9 月入职；周日至周六任选 5 天、7:00–23:00 排班；2:1 及以上；未写签证要求）。12/10 已在 Harrods Workday 建账号，填好个人信息并上传 CV，停在第 3 页 Application Questions，未提交：等 Byr 确认英国工作权利、是否持签证工作、是否需要担保、英国银行账户、NI 号码、是否被解雇过。",
+      "nextStep": {
+        "action": "等 Byr 确认工作权利等 6 道题后提交",
+        "due": "2026-12-20"
       }
     }
   ],
