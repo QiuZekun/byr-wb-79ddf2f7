@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T13:17:15+00:00",
+  "updatedAt": "2026-12-11T13:20:43+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1997,6 +1997,19 @@
       "nextStep": {
         "action": "等 Byr 确认工作权利等 6 道题后提交",
         "due": "2026-12-20"
+      }
+    },
+    {
+      "id": "ebury-fx-sales-2027",
+      "company": "Ebury",
+      "role": "FX Sales Associate / Graduate Business Developer 2027（Greenhouse 5040328101）",
+      "city": "London",
+      "deadline": "",
+      "status": "待确认",
+      "notes": "12/11 经 Bright Network 找到（伦敦 Victoria，每周 5 天到岗，B2B 销售，滚动招聘，薪资未写，未写签证限制）。申请表未填未提交：等 Byr 确认「目前是否在该国拥有不受限制的工作权利」(Yes/No)。",
+      "nextStep": {
+        "action": "等 Byr 确认无限制工作权利题后提交",
+        "due": ""
       }
     }
   ],
