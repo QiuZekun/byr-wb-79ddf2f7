@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T09:16:36+00:00",
+  "updatedAt": "2026-12-11T13:17:15+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -84,17 +84,22 @@
       "city": "London",
       "channel": "官网",
       "applied": "2026-10-17",
-      "stage": "测评/笔试",
-      "next": "在 Maki People 完成 WiseStart 技术测试和简短视频面试",
-      "nextDate": "2026-11-11",
+      "stage": "未通过",
+      "next": "",
+      "nextDate": "",
       "nextTime": "",
-      "updated": "2026-11-04",
-      "notes": "年薪 £52,000；11/4 15:17 通过筛选（邮件称 Analytics Graduate programme，伦敦），下一步在 Maki People 做技术测试+视频面试（限时，可分段休息），11/11 当天结束前完成；可用 AI 辅助但有 AI 检测",
+      "updated": "2026-12-11",
+      "notes": "年薪 £52,000；11/4 15:17 通过筛选（邮件称 Analytics Graduate programme，伦敦），下一步在 Maki People 做技术测试+视频面试（限时，可分段休息），11/11 当天结束前完成；可用 AI 辅助但有 AI 检测；12/11 12:49 Maki People 测评成绩评审后未通过",
       "history": [
         {
           "date": "2026-11-04",
           "time": "15:17",
           "text": "通过筛选，受邀在 Maki People 完成技术测试和视频面试（11/11 前）"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "12:49",
+          "text": "拒信：Maki People 测评成绩评审后不再推进"
         }
       ]
     },
