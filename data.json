@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T13:20:43+00:00",
+  "updatedAt": "2026-12-11T13:55:15+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1732,6 +1732,111 @@
           "text": "官网游客投递成功，确认页 Your application has been sent"
         }
       ]
+    },
+    {
+      "id": "qvc-ecommerce-grad-2027",
+      "company": "QVC UK",
+      "role": "Ecommerce Graduate Scheme（R84099）",
+      "city": "Chiswick",
+      "channel": "官网",
+      "applied": "2026-12-11",
+      "stage": "已投递",
+      "next": "等公司回复",
+      "nextDate": "",
+      "nextTime": "",
+      "updated": "2026-12-11",
+      "notes": "12/11 Byr 确认签证题选「任何雇主授权」；重新开始申请并提交，三道短文用既有草稿，移民状态选「其他有权工作的签证」注明 Graduate Visa。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "time": "13:42",
+          "text": "提交申请，确认页显示已收到"
+        }
+      ]
+    },
+    {
+      "id": "chubb-icap-2027",
+      "company": "Chubb",
+      "role": "International Chubb Associate Program（Oracle 37539）",
+      "city": "London",
+      "channel": "招聘平台",
+      "applied": "2026-12-11",
+      "stage": "已投递",
+      "next": "等公司回复",
+      "nextDate": "",
+      "nextTime": "",
+      "updated": "2026-12-11",
+      "notes": "12/11 Byr 确认欧盟工作权利=否、获准在该国工作=是；邮箱验证码验证后提交。需要担保=是，薪资期望填 Negotiable。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "time": "13:55",
+          "text": "提交申请，确认页显示已收到"
+        }
+      ]
+    },
+    {
+      "id": "ocu-bd-work-winning-2027",
+      "company": "OCU Group",
+      "role": "Business Development & Work Winning Graduate 2027（Borehamwood）",
+      "city": "Borehamwood",
+      "channel": "招聘平台",
+      "applied": "2026-12-11",
+      "stage": "已投递",
+      "next": "等公司回复",
+      "nextDate": "",
+      "nextTime": "",
+      "updated": "2026-12-11",
+      "notes": "12/11 Byr 确认工作权利选 Graduate Visa；提交，收到确认邮件。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "time": "13:45",
+          "text": "提交申请，确认页显示已收到"
+        }
+      ]
+    },
+    {
+      "id": "cfc-intern-2027",
+      "company": "CFC Underwriting",
+      "role": "Summer Internship 2027",
+      "city": "London",
+      "channel": "招聘平台",
+      "applied": "2026-12-11",
+      "stage": "已投递",
+      "next": "等公司回复",
+      "nextDate": "",
+      "nextTime": "",
+      "updated": "2026-12-11",
+      "notes": "12/11 Byr 确认有工作权利、可投入 2027 年 6–8 月 9 周；提交，收到确认邮件。后续：在线测评 → 短视频 → 2027 年初线下测评日。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "time": "13:45",
+          "text": "提交申请，确认页显示已收到"
+        }
+      ]
+    },
+    {
+      "id": "ebury-fx-sales-2027",
+      "company": "Ebury",
+      "role": "FX Sales Associate / Graduate Business Developer 2027（Greenhouse 5040328101）",
+      "city": "London",
+      "channel": "招聘平台",
+      "applied": "2026-12-11",
+      "stage": "已投递",
+      "next": "等公司回复",
+      "nextDate": "",
+      "nextTime": "",
+      "updated": "2026-12-11",
+      "notes": "12/11 Byr 确认无限制工作权利=是；两篇短文已按 CV 撰写，邮箱验证码后提交。",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "time": "13:57",
+          "text": "提交申请，确认页显示已收到"
+        }
+      ]
     }
   ],
   "plans": [
@@ -1911,19 +2016,6 @@
       }
     },
     {
-      "id": "qvc-ecommerce-grad-2027",
-      "company": "QVC UK",
-      "role": "Ecommerce Graduate Scheme（12个月轮岗，Workday R84099）",
-      "city": "London",
-      "deadline": "2027-01-03",
-      "status": "待确认",
-      "notes": "11/25 经 Indeed UK 找到，2027年9月入职，Chiswick 混合办公（每周2天到岗），薪资未写。已建 Workday 账号并填完个人信息、上传简历，停在 Application Questions 1/2，未提交：等 Byr 确认工作签证选项（3选1）和 Current salary 填 0。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第2条对应 QVC 签证题：选「authorised to work for any employer」（推断，待核对）。Current salary 按已确认默认填 0。未提交。",
-      "nextStep": {
-        "action": "等 Byr 回复签证选项和当前薪资后提交",
-        "due": ""
-      }
-    },
-    {
       "id": "swissre-lh-reinsurance-consultant-2027",
       "company": "Swiss Re",
       "role": "Graduate L&H Reinsurance Consultant（18个月项目，2027年9月1日入职，SuccessFactors 139912）",
@@ -1937,53 +2029,15 @@
       }
     },
     {
-      "id": "chubb-icap-2027",
-      "company": "Chubb",
-      "role": "International Chubb Associate Program（iCAP，2年核保培训生项目，Oracle job 37539）",
-      "city": "London",
-      "deadline": "",
-      "status": "待确认",
-      "notes": "12/03 经 Bright Network 找到（12/01 发布，任何专业可申请，数学要求低）。职位页未写入职日期（Bright Network 标题为 2027）。12/03 已用游客邮箱方式开始申请，第1步联系信息已填，停在第2步 Application Questions，未提交：等 Byr 确认「是否有欧盟工作权利」和「是否为公民或以其他方式获准在该国工作」两道题。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第3条对应 Chubb，但「有权工作」未区分欧盟工作权利与英国（职位所在国）工作权利两道题，仍待核对，未提交。 12/8 09:10 GMT Byr 微信回复「gll的短文你先起草 chubb否」：「chubb否」按12/7晚追问理解为「Do you have a right to work in the EU?」= No。另一道「是否为公民或以其他方式获准在该职位所在国工作」仍未单独确认，未提交。",
-      "nextStep": {
-        "action": "欧盟工作权利题按 Byr 回复填 No；等确认职位所在国工作权利题后提交"
-      }
-    },
-    {
-      "id": "ocu-bd-work-winning-2027",
-      "company": "OCU Group",
-      "role": "Business Development and Work Winning Graduate 2027（Pinpoint，Borehamwood）",
-      "city": "Borehamwood",
-      "deadline": "2027-01-31",
-      "status": "待确认",
-      "notes": "12/06 经 Gradcracker 找到：两年管培，地点 Borehamwood（也可 Stockport，已注明意向 Borehamwood），截止 2027-01-31。广告无驾照要求。Pinpoint 表单已部分填写（姓名、邮箱、电话、地址、简历、个人陈述提到 Borehamwood 和 Gradcracker），未提交。待 Byr 选择「Which option best describes your right to work in the UK?」多选项（含 Student visa with work permission、Graduate Visa 等）。另一必问题「Do you have a valid UK driving licence or do you plan on obtaining one before you start?」拟按已确认「无驾照且不打算考」填 No。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第4条对应 OCU：工作权利选项选 Graduate Visa（推断，待核对）。驾照题按已确认填 No。未提交。",
-      "nextStep": {
-        "action": "等 Byr 确认工作身份选项后提交",
-        "due": "2027-01-31"
-      }
-    },
-    {
       "id": "pg-junior-buyer-r154922",
       "company": "Procter & Gamble (P&G)",
       "role": "Junior Buyer（Influencer/Brand Building Purchases，Workday R000154922）",
       "city": "Weybridge",
       "deadline": "",
       "status": "待确认",
-      "notes": "12/06 经 Gradcracker 找到：入门级岗位，英国总部 Weybridge（Waterloo 通勤），年薪 £45,000，滚动招聘，广告写明会在现有签证到期后提供担保，无驾照要求；入职日期广告未写。Workday 已建账号，填到第 4/6 步，未提交。待 Byr 确认：①入职时英国工作身份（拟选「非英/爱公民，但届时持有允许在英国工作的签证/许可」）；②11–16 岁主要就读学校类型（拟选「在英国以外上学」）。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第5条对应 P&G：入职时工作身份为 Graduate Visa（推断，待核对）。11–16岁学校类型仍未回复，未提交。",
+      "notes": "12/06 经 Gradcracker 找到：入门级岗位，英国总部 Weybridge（Waterloo 通勤），年薪 £45,000，滚动招聘，广告写明会在现有签证到期后提供担保，无驾照要求；入职日期广告未写。Workday 已建账号，填到第 4/6 步，未提交。待 Byr 确认：①入职时英国工作身份（拟选「非英/爱公民，但届时持有允许在英国工作的签证/许可」）；②11–16 岁主要就读学校类型（拟选「在英国以外上学」）。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第5条对应 P&G：入职时工作身份为 Graduate Visa（推断，待核对）。11–16岁学校类型仍未回复，未提交。 12/11 Byr 确认入职时工作身份选 Graduate Visa、学校回复「A level」；选 Graduate Visa 后新增必填「签证/工作许可到期日」，未知，待 Byr 提供后提交。",
       "nextStep": {
-        "action": "等 Byr 确认工作身份和学校类型后提交",
-        "due": ""
-      }
-    },
-    {
-      "id": "cfc-intern-2027",
-      "company": "CFC Underwriting",
-      "role": "CFC Summer Internship 2027（9周带薪暑期实习，Bright Network 504714，Pinpoint 申请）",
-      "city": "London",
-      "deadline": "2027-01-04",
-      "status": "待确认",
-      "notes": "12/09 经 Bright Network 找到（伦敦办公室全职到岗，带薪，面向在读至最后一年学生，未写签证要求）。12/09 已在 CFC Pinpoint 填好姓名、邮箱、电话并上传 CV，未提交：等 Byr 确认两道必答题——「Do you have the right to work in the job's location?」和「能否在 2027 年 6–8 月投入 9 周」（她的可入职时间是 2027 年 7 月起）。提交后流程：在线测评 → 短视频 → 2027 年初伦敦线下测评日。",
-      "nextStep": {
-        "action": "等 Byr 确认工作权利题和 6–8 月 9 周时间后提交"
+        "action": "等 Byr 提供签证到期日后提交 P&G"
       }
     },
     {
@@ -1993,23 +2047,10 @@
       "city": "London",
       "deadline": "2026-12-20",
       "status": "待确认",
-      "notes": "12/10 经 Bright Network 找到（Knightsbridge 为主，常去 Hammersmith 和 Thatcham 仓库；2027 年 9 月入职；周日至周六任选 5 天、7:00–23:00 排班；2:1 及以上；未写签证要求）。12/10 已在 Harrods Workday 建账号，填好个人信息并上传 CV，停在第 3 页 Application Questions，未提交：等 Byr 确认英国工作权利、是否持签证工作、是否需要担保、英国银行账户、NI 号码、是否被解雇过。",
+      "notes": "12/10 经 Bright Network 找到（Knightsbridge 为主，常去 Hammersmith 和 Thatcham 仓库；2027 年 9 月入职；周日至周六任选 5 天、7:00–23:00 排班；2:1 及以上；未写签证要求）。12/10 已在 Harrods Workday 建账号，填好个人信息并上传 CV，停在第 3 页 Application Questions，未提交：等 Byr 确认英国工作权利、是否持签证工作、是否需要担保、英国银行账户、NI 号码、是否被解雇过。 12/11 Byr 回复被解雇=No；英国银行账户、NI 号码仍待确认。",
       "nextStep": {
         "action": "等 Byr 确认工作权利等 6 道题后提交",
         "due": "2026-12-20"
-      }
-    },
-    {
-      "id": "ebury-fx-sales-2027",
-      "company": "Ebury",
-      "role": "FX Sales Associate / Graduate Business Developer 2027（Greenhouse 5040328101）",
-      "city": "London",
-      "deadline": "",
-      "status": "待确认",
-      "notes": "12/11 经 Bright Network 找到（伦敦 Victoria，每周 5 天到岗，B2B 销售，滚动招聘，薪资未写，未写签证限制）。申请表未填未提交：等 Byr 确认「目前是否在该国拥有不受限制的工作权利」(Yes/No)。",
-      "nextStep": {
-        "action": "等 Byr 确认无限制工作权利题后提交",
-        "due": ""
       }
     }
   ],
