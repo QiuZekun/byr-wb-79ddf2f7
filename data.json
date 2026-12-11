@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T19:19:18+00:00",
+  "updatedAt": "2026-12-11T09:16:36+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1438,8 +1438,8 @@
       "next": "—",
       "nextDate": "",
       "nextTime": "",
-      "updated": "2026-12-10",
-      "notes": "11/16 约 13:34（GMT）SuccessFactors 提交成功，收到确认邮件。Byr 对 5 个是/否问题均答「否」。同日收到技能测评邮件：Numerical Reasoning Graduate，邮件称越快越好，未写截止时间。 12/10 16:40（UK）HSBC 邮件通知不进入下一阶段。",
+      "updated": "2026-12-11",
+      "notes": "11/16 约 13:34（GMT）SuccessFactors 提交成功，收到确认邮件。Byr 对 5 个是/否问题均答「否」。同日收到技能测评邮件：Numerical Reasoning Graduate，邮件称越快越好，未写截止时间。 12/10 16:40（UK）HSBC 邮件通知不进入下一阶段。 12/11 09:01（UK）HSBC 再次来信确认申请审核后不推进。",
       "history": [
         {
           "date": "2026-11-16",
@@ -1460,6 +1460,11 @@
           "date": "2026-12-10",
           "time": "16:40",
           "text": "HSBC 通知未进入下一阶段（未通过）"
+        },
+        {
+          "date": "2026-12-11",
+          "time": "09:01",
+          "text": "HSBC 再次邮件确认申请审核后不推进"
         }
       ]
     },
