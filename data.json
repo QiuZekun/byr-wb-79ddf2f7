@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T14:21:30+00:00",
+  "updatedAt": "2026-12-12T09:22:18+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1839,6 +1839,27 @@
         {
           "date": "2026-12-11",
           "time": "13:57",
+          "text": "提交申请，确认页显示已收到"
+        }
+      ]
+    },
+    {
+      "id": "knowbe4-marketing-intern-2027",
+      "company": "KnowBe4",
+      "role": "Marketing Intern (Demand Generation) 2027 暑期实习（Greenhouse 8970698002）",
+      "city": "London",
+      "channel": "官网",
+      "applied": "2026-12-12",
+      "stage": "已投递",
+      "next": "等公司回复",
+      "nextDate": "",
+      "nextTime": "",
+      "updated": "2026-12-12",
+      "notes": "12/12 经 LinkedIn 找到，公司 Greenhouse 官网投递；2027 年夏季 3 个月实习，具体开始日期未写；签证问题按已确认答案：将来需要担保=是。",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "time": "09:35",
           "text": "提交申请，确认页显示已收到"
         }
       ]
