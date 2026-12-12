@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T13:28:23+00:00",
+  "updatedAt": "2026-12-12T14:05:16+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1863,6 +1863,27 @@
           "text": "提交申请，确认页显示已收到"
         }
       ]
+    },
+    {
+      "id": "method-residency-pm-2027",
+      "company": "Method（GlobalLogic / Hitachi）",
+      "role": "Residency Internship Program – Product Management（2027 Summer Residency，Greenhouse 8207611003）",
+      "city": "London",
+      "channel": "官网",
+      "applied": "2026-12-12",
+      "stage": "已投递",
+      "next": "等公司回复",
+      "nextDate": "",
+      "nextTime": "",
+      "updated": "2026-12-12",
+      "notes": "12/12 经 TargetJobs 找到，伦敦带薪暑期实习 £20/小时；Byr 确认无 LinkedIn（填 N/A），签证说明填 Graduate visa、将来需要担保。",
+      "history": [
+        {
+          "date": "2026-12-12",
+          "time": "14:15",
+          "text": "提交申请，确认页显示已收到"
+        }
+      ]
     }
   ],
   "plans": [
@@ -2077,18 +2098,6 @@
       "nextStep": {
         "action": "等 Byr 确认工作权利等 6 道题后提交",
         "due": "2026-12-20"
-      }
-    },
-    {
-      "id": "method-residency-pm-2027",
-      "company": "Method（GlobalLogic / Hitachi）",
-      "role": "Residency Internship Program – Product Management（2027 Summer Residency，Greenhouse 8207611003）",
-      "city": "London",
-      "deadline": "",
-      "status": "待确认",
-      "notes": "12/12 经 TargetJobs 找到：伦敦带薪暑期实习 £20/小时，滚动招聘，具体开始日期和时长未写。Greenhouse 表格已填好（简历已上传，「是否有权在英国工作」填 Yes），未提交：必填「LinkedIn Profile」未知；选填签证说明（签证类型和到期日）需 Byr 确认是否填写。",
-      "nextStep": {
-        "action": "等 Byr 提供 LinkedIn 链接并确认签证说明后提交 Method"
       }
     }
   ],
