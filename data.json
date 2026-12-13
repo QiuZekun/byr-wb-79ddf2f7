@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T14:05:16+00:00",
+  "updatedAt": "2026-12-13T08:16:44+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1636,12 +1636,12 @@
       "city": "London",
       "channel": "官网",
       "applied": "2026-11-27",
-      "stage": "测评/笔试",
-      "next": "打开申请页面完成 Bending Spoons 选拔任务（部分步骤可能有截止日期，邮件未写明）",
+      "stage": "未通过",
+      "next": "",
       "nextDate": "",
       "nextTime": "",
-      "updated": "2026-11-30",
-      "notes": "经 huntukvisasponsors.com 找到，在 Bending Spoons 官网表单提交（邮箱验证码验证）；确认页 “Application submitted!”。B2B 销售岗，London 起薪约 £68,579；岗位未写明入职日期。签证题选需要担保（Yes）。提交后的可选补充信息表（LinkedIn、求职信等）未填。 11/30 08:02 邮件：已通过筛选，邀请完成若干任务，需在申请页面查看后续步骤，部分可能有截止日期。",
+      "updated": "2026-12-12",
+      "notes": "经 huntukvisasponsors.com 找到，在 Bending Spoons 官网表单提交（邮箱验证码验证）；确认页 “Application submitted!”。B2B 销售岗，London 起薪约 £68,579；岗位未写明入职日期。签证题选需要担保（Yes）。提交后的可选补充信息表（LinkedIn、求职信等）未填。 11/30 08:02 邮件：已通过筛选，邀请完成若干任务，需在申请页面查看后续步骤，部分可能有截止日期。 12/12 23:59 邮件：任务作业截止前未收到提交，无法继续推进申请；可日后重新申请。",
       "history": [
         {
           "date": "2026-11-27",
@@ -1652,6 +1652,11 @@
           "date": "2026-11-30",
           "time": "08:02",
           "text": "通过筛选，收到完成若干任务的邀请"
+        },
+        {
+          "date": "2026-12-12",
+          "time": "23:59",
+          "text": "任务作业逾期未提交，公司表示无法继续推进申请"
         }
       ]
     },
