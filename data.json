@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T09:17:41+00:00",
+  "updatedAt": "2026-12-14T17:30:24+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1894,6 +1894,27 @@
           "date": "2026-12-12",
           "time": "14:15",
           "text": "提交申请，确认页显示已收到"
+        }
+      ]
+    },
+    {
+      "id": "publicis-ignite-media-2027",
+      "company": "Publicis Groupe UK",
+      "role": "Ignite Summer Internship 2027 – Media Intern（iCIMS 2026-196559）",
+      "city": "London",
+      "channel": "招聘平台",
+      "applied": "2026-12-14",
+      "stage": "已投递",
+      "next": "等 Arctic Shores 游戏化测评邀请邮件",
+      "nextDate": "",
+      "nextTime": "",
+      "updated": "2026-12-14",
+      "notes": "12/14 经 Bright Network 找到；伦敦混合办公带薪暑期实习，2027/7/6–9/16，£25,250（按比例）。流程：Arctic Shores 测评 → 招聘官通话 → 评估中心（Media 组 2027/2/5）。签证题：目前可工作=是（学生签），将来需要担保=是。",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "time": "17:30",
+          "text": "提交申请，iCIMS 显示提交成功"
         }
       ]
     }
