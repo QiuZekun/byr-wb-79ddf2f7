@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T17:30:24+00:00",
+  "updatedAt": "2026-12-14T17:31:31+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1794,17 +1794,22 @@
       "city": "Borehamwood",
       "channel": "招聘平台",
       "applied": "2026-12-11",
-      "stage": "已投递",
-      "next": "等公司回复",
+      "stage": "未通过",
+      "next": "",
       "nextDate": "",
       "nextTime": "",
-      "updated": "2026-12-11",
-      "notes": "12/11 Byr 确认工作权利选 Graduate Visa；提交，收到确认邮件。",
+      "updated": "2026-12-14",
+      "notes": "12/11 Byr 确认工作权利选 Graduate Visa；提交，收到确认邮件。 12/14 09:16 收到拒信：不进入下一阶段。",
       "history": [
         {
           "date": "2026-12-11",
           "time": "13:45",
           "text": "提交申请，确认页显示已收到"
+        },
+        {
+          "date": "2026-12-14",
+          "time": "09:16",
+          "text": "收到拒信，不进入下一阶段"
         }
       ]
     },
