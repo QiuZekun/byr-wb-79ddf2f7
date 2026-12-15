@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:25:42+00:00",
+  "updatedAt": "2026-12-15T17:22:40+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2159,6 +2159,18 @@
       "nextStep": {
         "action": "等 Byr 确认工作权利等 6 道题后提交",
         "due": "2026-12-20"
+      }
+    },
+    {
+      "id": "itsu-future-leaders-2027",
+      "company": "itsu（itsu Grocery）",
+      "role": "Graduate – Future Leaders Scheme 2027（两年轮岗：Marketing/Sales/International/Finance，Bright Network 505308）",
+      "city": "London",
+      "deadline": "",
+      "status": "待确认",
+      "notes": "12/15 经 Bright Network 找到：伦敦 Victoria，每周到办公室 3 天，2027 年 8 月 30 日那周入职，薪资 Competitive + Bonus。在 itsu 官网申请，表单未填未提交：等 Byr 确认两道必填题——（1）What is your right to work in the UK?（自由填写，拟写 Student visa 至 2027-01-11、将来需要担保）；（2）是否有残疾（仅 Yes/No）。12/15 微信发送失败（ret=-2），已排队待重发。",
+      "nextStep": {
+        "action": "等 Byr 确认工作权利和残疾两道题后提交 itsu"
       }
     }
   ],
