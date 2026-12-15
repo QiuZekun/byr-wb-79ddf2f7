@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T17:31:31+00:00",
+  "updatedAt": "2026-12-15T16:25:42+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1752,19 +1752,30 @@
       "city": "Chiswick",
       "channel": "官网",
       "applied": "2026-12-11",
-      "stage": "已投递",
-      "next": "等公司回复",
+      "stage": "一面",
+      "next": "完成 Willo 单向视频面试（时间自选），链接在 Willo 邮件里",
       "nextDate": "",
       "nextTime": "",
-      "updated": "2026-12-11",
-      "notes": "12/11 Byr 确认签证题选「任何雇主授权」；重新开始申请并提交，三道短文用既有草稿，移民状态选「其他有权工作的签证」注明 Graduate Visa。",
+      "updated": "2026-12-15",
+      "notes": "12/11 Byr 确认签证题选「任何雇主授权」；重新开始申请并提交，三道短文用既有草稿，移民状态选「其他有权工作的签证」注明 Graduate Visa。 12/15 15:27 收到进入下一阶段通知；15:32 收到 Willo 单向视频面试邀请，邮件未写截止日期。",
       "history": [
         {
           "date": "2026-12-11",
           "time": "13:42",
           "text": "提交申请，确认页显示已收到"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "15:27",
+          "text": "初筛通过，进入下一阶段"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "15:32",
+          "text": "收到 Willo 单向视频面试邀请"
         }
-      ]
+      ],
+      "reachedInterview": true
     },
     {
       "id": "chubb-icap-2027",
@@ -1922,6 +1933,31 @@
           "text": "提交申请，iCIMS 显示提交成功"
         }
       ]
+    },
+    {
+      "id": "markel-london-market-claims-2027",
+      "company": "Markel International",
+      "role": "Graduate Programme – London Market Claims（Claims Adjuster & Claims Operations Assistant，ref 1756524）",
+      "city": "London",
+      "channel": "招聘平台",
+      "applied": "2026-12-01",
+      "stage": "未通过",
+      "next": "",
+      "nextDate": "",
+      "nextTime": "",
+      "updated": "2026-12-15",
+      "notes": "12/01 12:3x GMT 经 Sanctuary Graduates 提交。Right to work 选「I hold a Student/Graduate visa」（Byr 确认有工作权限）。页面显示 Application received，等待顾问联系。 12/15 12:57 Sanctuary Graduates 来信：申请未成功。",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "text": "经 Sanctuary Graduates 提交"
+        },
+        {
+          "date": "2026-12-15",
+          "time": "12:57",
+          "text": "收到拒信，申请未成功"
+        }
+      ]
     }
   ],
   "plans": [
@@ -2072,19 +2108,6 @@
       "nextStep": {
         "action": "等 Byr 回复第4步问题后填写提交",
         "due": "2026-11-30"
-      }
-    },
-    {
-      "id": "markel-london-market-claims-2027",
-      "company": "Markel International",
-      "role": "Graduate Programme – London Market Claims（Claims Adjuster & Claims Operations Assistant，ref 1756524）",
-      "city": "London",
-      "deadline": "2027-01-08",
-      "status": "已投递",
-      "notes": "12/01 12:3x GMT 经 Sanctuary Graduates 提交。Right to work 选「I hold a Student/Graduate visa」（Byr 确认有工作权限）。页面显示 Application received，等待顾问联系。",
-      "nextStep": {
-        "action": "留意邮件，等顾问联系",
-        "due": ""
       }
     },
     {
