@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T20:58:26+00:00",
+  "updatedAt": "2026-12-17T20:04:29+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2148,9 +2148,9 @@
       "city": "Weybridge",
       "deadline": "",
       "status": "待确认",
-      "notes": "12/06 经 Gradcracker 找到：入门级岗位，英国总部 Weybridge（Waterloo 通勤），年薪 £45,000，滚动招聘，广告写明会在现有签证到期后提供担保，无驾照要求；入职日期广告未写。Workday 已建账号，填到第 4/6 步，未提交。待 Byr 确认：①入职时英国工作身份（拟选「非英/爱公民，但届时持有允许在英国工作的签证/许可」）；②11–16 岁主要就读学校类型（拟选「在英国以外上学」）。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第5条对应 P&G：入职时工作身份为 Graduate Visa（推断，待核对）。11–16岁学校类型仍未回复，未提交。 12/11 Byr 确认入职时工作身份选 Graduate Visa、学校回复「A level」；选 Graduate Visa 后新增必填「签证/工作许可到期日」，未知，待 Byr 提供后提交。",
+      "notes": "12/06 经 Gradcracker 找到：入门级岗位，英国总部 Weybridge（Waterloo 通勤），年薪 £45,000，滚动招聘，广告写明会在现有签证到期后提供担保，无驾照要求；入职日期广告未写。Workday 已建账号，填到第 4/6 步，未提交。待 Byr 确认：①入职时英国工作身份（拟选「非英/爱公民，但届时持有允许在英国工作的签证/许可」）；②11–16 岁主要就读学校类型（拟选「在英国以外上学」）。 12/7 19:32 GMT Byr 微信回复「1否 2任何雇主授权 3有权工作 4graduate visa 5 graduate visa」，按12/7待办顺序推断第5条对应 P&G：入职时工作身份为 Graduate Visa（推断，待核对）。11–16岁学校类型仍未回复，未提交。 12/11 Byr 确认入职时工作身份选 Graduate Visa、学校回复「A level」；选 Graduate Visa 后新增必填「签证/工作许可到期日」，未知，待 Byr 提供后提交。 12/17 19:48 GMT Byr 微信回复 Graduate Visa 有效期到 2029 年 4 月（未说明具体日期）。",
       "nextStep": {
-        "action": "等 Byr 提供签证到期日后提交 P&G"
+        "action": "Byr 已提供 Graduate Visa 到期时间（2029 年 4 月），待提交 P&G"
       }
     },
     {
@@ -2160,9 +2160,9 @@
       "city": "London",
       "deadline": "2026-12-20",
       "status": "待确认",
-      "notes": "12/10 经 Bright Network 找到（Knightsbridge 为主，常去 Hammersmith 和 Thatcham 仓库；2027 年 9 月入职；周日至周六任选 5 天、7:00–23:00 排班；2:1 及以上；未写签证要求）。12/10 已在 Harrods Workday 建账号，填好个人信息并上传 CV，停在第 3 页 Application Questions，未提交：等 Byr 确认英国工作权利、是否持签证工作、是否需要担保、英国银行账户、NI 号码、是否被解雇过。 12/11 Byr 回复被解雇=No；英国银行账户、NI 号码仍待确认。",
+      "notes": "12/10 经 Bright Network 找到（Knightsbridge 为主，常去 Hammersmith 和 Thatcham 仓库；2027 年 9 月入职；周日至周六任选 5 天、7:00–23:00 排班；2:1 及以上；未写签证要求）。12/10 已在 Harrods Workday 建账号，填好个人信息并上传 CV，停在第 3 页 Application Questions，未提交：等 Byr 确认英国工作权利、是否持签证工作、是否需要担保、英国银行账户、NI 号码、是否被解雇过。 12/11 Byr 回复被解雇=No；英国银行账户、NI 号码仍待确认。 12/17 19:48 GMT Byr 微信回复「1 有」，按当晚待办顺序理解为：有英国银行账户；NI 按已存资料为没有（她未另行说明）。",
       "nextStep": {
-        "action": "等 Byr 确认工作权利等 6 道题后提交",
+        "action": "Byr 已回复有英国银行账户，待提交 Harrods",
         "due": "2026-12-20"
       }
     },
@@ -2173,9 +2173,9 @@
       "city": "London",
       "deadline": "",
       "status": "待确认",
-      "notes": "12/15 经 Bright Network 找到：伦敦 Victoria，每周到办公室 3 天，2027 年 8 月 30 日那周入职，薪资 Competitive + Bonus。在 itsu 官网申请，表单未填未提交：等 Byr 确认两道必填题——（1）What is your right to work in the UK?（自由填写，拟写 Student visa 至 2027-01-11、将来需要担保）；（2）是否有残疾（仅 Yes/No）。12/15 微信发送失败（ret=-2），已排队待重发。",
+      "notes": "12/15 经 Bright Network 找到：伦敦 Victoria，每周到办公室 3 天，2027 年 8 月 30 日那周入职，薪资 Competitive + Bonus。在 itsu 官网申请，表单未填未提交：等 Byr 确认两道必填题——（1）What is your right to work in the UK?（自由填写，拟写 Student visa 至 2027-01-11、将来需要担保）；（2）是否有残疾（仅 Yes/No）。12/15 微信发送失败（ret=-2），已排队待重发。 12/17 19:04–19:10 已补发两道题的微信询问。12/17 19:48 GMT Byr 微信回复「3 有graduate visa 到29年四月」，工作权文字改为持有 Graduate Visa、有效期到 2029 年 4 月；残疾题（Yes/No）仍待她确认。",
       "nextStep": {
-        "action": "等 Byr 确认工作权利和残疾两道题后提交 itsu"
+        "action": "工作权文字已按 Byr 回复改为 Graduate Visa 至 2029 年 4 月；等她确认残疾题后提交 itsu"
       }
     }
   ],
