@@ -1,8 +1,29 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T17:29:42+00:00",
+  "updatedAt": "2026-12-18T21:26:16+00:00",
   "timezone": "Europe/London",
   "apps": [
+    {
+      "id": "aries-global-growth-intern",
+      "company": "Aries Global",
+      "role": "Growth Intern (London)",
+      "city": "London",
+      "channel": "官网",
+      "applied": "2026-12-18",
+      "stage": "已投递",
+      "next": "",
+      "nextDate": "",
+      "nextTime": "",
+      "updated": "2026-12-18",
+      "notes": "12/18 已通过 Ashby 官网投递 Growth Intern（London），填报可入职时间 July 2027，暂无需额外操作，等待筛选通知。",
+      "history": [
+        {
+          "date": "2026-12-18",
+          "time": "21:26",
+          "text": "已通过 Ashby 官网提交申请（Growth Intern, London），等待筛选通知"
+        }
+      ]
+    },
     {
       "id": "kh",
       "company": "Kraft Heinz",
