@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T09:01:38+00:00",
+  "updatedAt": "2026-12-18T09:22:55+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2184,6 +2184,18 @@
       "notes": "12/15 经 Bright Network 找到：伦敦 Victoria，每周到办公室 3 天，2027 年 8 月 30 日那周入职，薪资 Competitive + Bonus。在 itsu 官网申请，表单未填未提交：等 Byr 确认两道必填题——（1）What is your right to work in the UK?（自由填写，拟写 Student visa 至 2027-01-11、将来需要担保）；（2）是否有残疾（仅 Yes/No）。12/15 微信发送失败（ret=-2），已排队待重发。 12/17 19:04–19:10 已补发两道题的微信询问。12/17 19:48 GMT Byr 微信回复「3 有graduate visa 到29年四月」，工作权文字改为持有 Graduate Visa、有效期到 2029 年 4 月；残疾题（Yes/No）仍待她确认。",
       "nextStep": {
         "action": "工作权文字已按 Byr 回复改为 Graduate Visa 至 2029 年 4 月；等她确认残疾题后提交 itsu"
+      }
+    },
+    {
+      "id": "balfour-beatty-customer-comms-2027",
+      "company": "Balfour Beatty",
+      "role": "Customer & Communications Graduate 2027（Job EC01822，Grays / Lower Thames Crossing）",
+      "city": "Grays (East London / Essex)",
+      "deadline": "",
+      "status": "待确认",
+      "notes": "12/18 经 Gradcracker 找到：Grays（Lower Thames Crossing 项目，东伦敦通勤可达），2027年9月入职，起薪 £31,000+，工作偏客户沟通、社区活动与内容创作，无数学编程或驾照要求，滚动招聘。官网单页表单无需建号，未填未提交，待 Byr 确认：①Do you have the right to work in the UK?（三选一：Yes - Permanent right to work in the UK / Yes - Limited time Visa (with expiry) / No）；②Do you require sponsorship within the next 3 years?（拟选 Yes）；③起薪 £31,000 是否符合预期（Yes/No，拟选 Yes）；④两道开放题（Why Balfour Beatty / Tell us about yourself）是否由助手按简历起草并提交，或因地点放弃。12/18 约09:25 GMT 已微信询问 Byr。",
+      "nextStep": {
+        "action": "等 Byr 确认英国工作权选项、£31,000 薪资预期及两道短文是否代写后提交 Balfour Beatty"
       }
     }
   ],
