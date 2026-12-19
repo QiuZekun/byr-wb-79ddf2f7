@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T09:27:36+00:00",
+  "updatedAt": "2026-12-19T13:32:20+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2241,6 +2241,19 @@
       "notes": "12/19 在 Lever 找到：ION Group 伦敦 2027 领导力轮岗项目（18个月 3 次轮岗，涵盖 Product Strategy / Product Management / Consulting & Delivery / Sales & Account Management / Corporate Development / Project Management 等，2:1 及以上、接受商科/STEM 2027 届，滚动招聘，无驾照/国籍/不担保限制）。表单已核查完（无短文题，基本信息和学历均齐），因含必填工作权题「Are you legally authorized to work in United Kingdom for any employer?（Yes / No）」，按规则暂存未提交，已微信请 Byr 确认（下一题是否需要担保将按之前确认填 Yes）。",
       "nextStep": {
         "action": "等 Byr 确认英国合法工作权题（Yes/No）后提交 ION Group"
+      }
+    },
+    {
+      "id": "comparethemarket-future-leader-2027",
+      "company": "Compare the Market",
+      "role": "Future Leader Graduate Programme 2027（London / Peterborough，Oracle Job 100455）",
+      "city": "London",
+      "deadline": "2026-12-21",
+      "status": "待确认",
+      "notes": "12/19 在 Bright Network / Oracle Cloud 找到：24 个月管理轮岗项目（Customer & Operations / Commercial & Finance / Product / Data & AI / Risk），2027 年 9 月入职，要求 2:1 及以上，无驾照/国籍/不担保限制，官网写明 London or Peterborough，12/21–12/22 截止。已上传简历并核查前 3 步表单（无短文题，基本资料、学历、2:1 确认、2027 毕业均齐，未来需要担保按确认填 Yes），因含必填签证题「Do you currently require sponsorship to work in the UK?（Yes / No）」且岗位地点含 London/Peterborough，按规则暂存未提交，已请 Byr 确认。",
+      "nextStep": {
+        "action": "等 Byr 确认当前是否需要担保（Yes/No）及接受 London/Peterborough 后提交 Compare the Market",
+        "due": "2026-12-21"
       }
     }
   ],
