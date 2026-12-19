@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T13:32:20+00:00",
+  "updatedAt": "2026-12-19T17:23:45+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2254,6 +2254,19 @@
       "nextStep": {
         "action": "等 Byr 确认当前是否需要担保（Yes/No）及接受 London/Peterborough 后提交 Compare the Market",
         "due": "2026-12-21"
+      }
+    },
+    {
+      "id": "sto-building-group-2027",
+      "company": "STO Building Group (Structure Tone UK)",
+      "role": "2027 Graduate Programme（Operations，Oracle Job 54829）",
+      "city": "London",
+      "deadline": "2027-02-28",
+      "status": "待确认",
+      "notes": "12/19 经 Bright Network 找到（12/18 发布，London，Operations 方向全职 2027 毕业生项目，薪资与具体入职月份未写，截止 2027-02-28）。已打开 Oracle 申请表，尚未填写和提交；需 Byr 确认两道必填题（均为 Yes/No）：1) Are you legally able to work in the UK/Ireland? 2) This is not a remote or hybrid role. Is this acceptable for you?（12/19 微信发送返回 ret=-2 prepare failed，待重试通知）",
+      "nextStep": {
+        "action": "微信确认两道必填题（英国/爱尔兰工作权利 + 全职线下无远程）后提交",
+        "due": "2027-02-28"
       }
     }
   ],
