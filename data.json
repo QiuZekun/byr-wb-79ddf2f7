@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T21:26:16+00:00",
+  "updatedAt": "2026-12-19T09:27:36+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2229,6 +2229,18 @@
       "notes": "12/18 经 Gradcracker / AECOM 官网找到：伦敦混合办公，2027年暑期入职，接受 Business Management 及相关专业（2:1，硕士加分），无数学编程、驾照或国籍要求，滚动招聘。SmartRecruiters 表单第一页已填（含简历与求职信），停在第二页未提交，已微信询问 Byr 确认 6 项必填：①无担保工作权（Yes/No，拟 No）；②当前/对应签证状态（Tier 4 Student Visa / UK Graduate Visa / Other）；③第2/3志愿办公地点；④本人及亲属是否为政府机构雇员（Yes/No/Unsure）；⑤居住地合规两题（中国大陆 No、英国 Yes）；⑥1440字符短文（Why AECOM & role，是否由助手按简历代写）。",
       "nextStep": {
         "action": "等 Byr 确认签证/工作权、备选地点、政府亲属、居住地及短文后提交 AECOM"
+      }
+    },
+    {
+      "id": "ion-ldp-2027",
+      "company": "ION Group",
+      "role": "Rotational Analyst, 2027 Leadership Development Program（London，Lever）",
+      "city": "London",
+      "deadline": "",
+      "status": "待确认",
+      "notes": "12/19 在 Lever 找到：ION Group 伦敦 2027 领导力轮岗项目（18个月 3 次轮岗，涵盖 Product Strategy / Product Management / Consulting & Delivery / Sales & Account Management / Corporate Development / Project Management 等，2:1 及以上、接受商科/STEM 2027 届，滚动招聘，无驾照/国籍/不担保限制）。表单已核查完（无短文题，基本信息和学历均齐），因含必填工作权题「Are you legally authorized to work in United Kingdom for any employer?（Yes / No）」，按规则暂存未提交，已微信请 Byr 确认（下一题是否需要担保将按之前确认填 Yes）。",
+      "nextStep": {
+        "action": "等 Byr 确认英国合法工作权题（Yes/No）后提交 ION Group"
       }
     }
   ],
