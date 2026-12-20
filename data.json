@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T17:32:04+00:00",
+  "updatedAt": "2026-12-20T21:29:42+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2304,6 +2304,20 @@
       "status": "待确认",
       "notes": "24个月商业/客户洞察轮岗（£36,000，2027-09-06入职）。已在 tescoearlycareers.groupgti.com 注册账号并开启申请（#85），卡在第一页必填题：Do you have the Right to Work (RTW) in the UK or ROI for the full duration of the scheme you're applying for?（Yes/No），待 Byr 确认。",
       "url": "https://tescoearlycareers.groupgti.com/prescreening/eligibilityquestions?prescreeningApplicationId=96f86939-5c62-45a7-b4f6-bb82f85d5524"
+    },
+    {
+      "id": "shiseido-commercial-intern-2027",
+      "company": "Shiseido",
+      "role": "Commercial Intern x 3 – Fragrance, Skincare & NARS（12个月带薪实习，SAP SuccessFactors 17585）",
+      "city": "London",
+      "deadline": "",
+      "status": "待确认",
+      "notes": "12/20 在 Bright Network 找到（12/18 发布，伦敦总部，2027年7月5日入职，12个月固定期限合同，£27,000/年，商业/大客户支持与Excel数据分析，无编程/驾照/国籍/不担保限制，滚动截止）。已在 Shiseido SAP SuccessFactors 注册并激活账号、保存草稿，卡在必填工作权限制题「Are there any restrictions on your right to legally work in the UK?」及「* Eligible to Work（Yes / No / Other + 补充说明框）」，按规则暂存未提交待 Byr 确认后补全简历与学历再提交。（12/20 微信发送失败 ret=-2，已加入 pending-sends.json 待补发）",
+      "nextStep": {
+        "action": "等 Byr 确认英国工作权限制题（Eligible to Work: Yes/No/Other 及补充说明）后补全简历与学历并提交 Shiseido",
+        "due": ""
+      },
+      "url": "https://careers.shiseido.com/job/London-Commercial-Intern-x-3-Fragrance,-Skincare-&-NARS-12-MONTHS-FTC-LND/1467689633/"
     }
   ],
   "reviews": [],
