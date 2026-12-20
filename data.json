@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T17:23:45+00:00",
+  "updatedAt": "2026-12-20T09:26:30+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2267,6 +2267,19 @@
       "nextStep": {
         "action": "微信确认两道必填题（英国/爱尔兰工作权利 + 全职线下无远程）后提交",
         "due": "2027-02-28"
+      }
+    },
+    {
+      "id": "wtw-ee-consulting-grad-2027",
+      "company": "WTW (Willis Towers Watson)",
+      "role": "2027 Employee Experience Consulting Graduate Programme（London，Oracle Job 202605440）",
+      "city": "London",
+      "deadline": "2027-02-01",
+      "status": "待确认",
+      "notes": "12/20 经 Gradcracker / WTW 官网找到（12/11 发布，London 混合办公每周至少 2 天到岗，偏员工体验沟通、咨询与项目管理，2:1 及以上不限专业，市场/传播/商科加分，无驾照/国籍/不担保限制，截止 2027-02-01，每年限投 1 个项目）。已打开 Oracle 申请表（未填写和提交），因含必填工作权题「Are you legally authorized to work in the country for the position which you are applying?（Yes / No）」且同页无单独担保题，按规则暂存待 Byr 确认。（12/20 微信发送失败，已加入 pending-sends.json 待补发）",
+      "nextStep": {
+        "action": "等 Byr 确认英国合法工作权题（Yes/No）后提交 WTW",
+        "due": "2027-02-01"
       }
     }
   ],
