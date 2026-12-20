@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T09:26:30+00:00",
+  "updatedAt": "2026-12-20T13:20:41+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2280,6 +2280,19 @@
       "nextStep": {
         "action": "等 Byr 确认英国合法工作权题（Yes/No）后提交 WTW",
         "due": "2027-02-01"
+      }
+    },
+    {
+      "id": "legal-and-general-ri-grad-2027",
+      "company": "Legal & General (LGIM)",
+      "role": "Graduate - Responsible Investment Programme - London - 2027（SmartRecruiters 744000167462219）",
+      "city": "London",
+      "deadline": "2026-12-23",
+      "status": "待确认",
+      "notes": "12/20 在 SmartRecruiters 官网找到（12/16 发布，London One Coleman Street，2027年9月入职，ESG研究与公司治理/Stewardship轮岗，要求2:1不限专业+GCSE数英Grade 5，Excel/Python/SQL加分，无驾照/国籍/不担保限制，12/23截止且滚动招满即止）。已打开 SmartRecruiters 申请表并填完第1页，第2页因含必填工作权题「Do you currently have the right to legally reside and work in the UK?（Yes / No）」及选填 Skilled Worker 担保/签证路径题，加三道必填确认题（专业资格/合理调整/学业减免情况），按规则暂存未提交待 Byr 确认。（12/20 微信发送失败 ret=-2，已加入 pending-sends.json 待补发）",
+      "nextStep": {
+        "action": "等 Byr 确认英国合法居住工作权题（Yes/No）及签证路径后提交 Legal & General",
+        "due": "2026-12-23"
       }
     }
   ],
