@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:20:41+00:00",
+  "updatedAt": "2026-12-20T17:32:04+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2294,6 +2294,16 @@
         "action": "等 Byr 确认英国合法居住工作权题（Yes/No）及签证路径后提交 Legal & General",
         "due": "2026-12-23"
       }
+    },
+    {
+      "id": "tesco-dunnhumby-ccl-2027",
+      "company": "Tesco / dunnhumby",
+      "role": "Graduate Associate – Customer & Commercial Leadership Programme 2027",
+      "city": "London / Welwyn Garden City",
+      "deadline": "2027-01-31",
+      "status": "待确认",
+      "notes": "24个月商业/客户洞察轮岗（£36,000，2027-09-06入职）。已在 tescoearlycareers.groupgti.com 注册账号并开启申请（#85），卡在第一页必填题：Do you have the Right to Work (RTW) in the UK or ROI for the full duration of the scheme you're applying for?（Yes/No），待 Byr 确认。",
+      "url": "https://tescoearlycareers.groupgti.com/prescreening/eligibilityquestions?prescreeningApplicationId=96f86939-5c62-45a7-b4f6-bb82f85d5524"
     }
   ],
   "reviews": [],
