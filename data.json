@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T08:16:27+00:00",
+  "updatedAt": "2026-12-21T09:33:15+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2323,6 +2323,20 @@
         "due": ""
       },
       "url": "https://careers.shiseido.com/job/London-Commercial-Intern-x-3-Fragrance,-Skincare-&-NARS-12-MONTHS-FTC-LND/1467689633/"
+    },
+    {
+      "id": "inverto-associate-consultant-london-2027",
+      "company": "Inverto | a BCG company",
+      "role": "(Associate) Consultant in Procurement/Supply Chain London（d.vinci 28）",
+      "city": "London",
+      "deadline": "2027-03-31",
+      "status": "待确认",
+      "notes": "12/21 在 Bright Network 找到（BCG 旗下采购与供应链管理咨询，伦敦，2027-03-31 截止，无注册账号门槛，无编程/驾照/国籍/不担保限制）。打开 d.vinci 表单后按规则暂缓未提交，待 Byr 确认四项：①签证题「Do you require a visa / sponsorship to work in the UK?」（Yes/No，未写未来）；②职位页写明需附 Transcripts（与英文 CV 合并上传）；③100–200 词动机简答题（Why Inverto）；④Desired Salary 写法（Competitive 或具体数字）。（12/21 微信发送失败 ret=-2，已加入 pending-sends.json 待补发）",
+      "nextStep": {
+        "action": "等 Byr 确认签证题、是否附 UCL 成绩单、100–200 词动机题及期望薪资后一次填写提交 Inverto",
+        "due": "2027-03-31"
+      },
+      "url": "https://inverto.dvinci-hr.com/en/p/homepage_en/jobs/28/associate-consultant-in-procurement-supply-chain-management"
     }
   ],
   "reviews": [],
