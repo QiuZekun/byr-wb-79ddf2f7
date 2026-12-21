@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:29:42+00:00",
+  "updatedAt": "2026-12-21T08:16:27+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1992,17 +1992,22 @@
       "city": "London",
       "channel": "官网",
       "applied": "2026-12-17",
-      "stage": "已投递",
-      "next": "等公司回复",
+      "stage": "未通过",
+      "next": "",
       "nextDate": "",
       "nextTime": "",
-      "updated": "2026-12-17",
-      "notes": "12/10 经 Bright Network 找到（Knightsbridge 为主，常去 Hammersmith 和 Thatcham 仓库；2027 年 9 月入职；周日至周六任选 5 天、7:00–23:00 排班；2:1 及以上；未写签证要求）。12/10 已在 Harrods Workday 建账号，填好个人信息并上传 CV，停在第 3 页 Application Questions，未提交：等 Byr 确认英国工作权利、是否持签证工作、是否需要担保、英国银行账户、NI 号码、是否被解雇过。 12/11 Byr 回复被解雇=No；英国银行账户、NI 号码仍待确认。 12/17 19:48 GMT Byr 微信回复「1 有」，按当晚待办顺序理解为：有英国银行账户；NI 按已存资料为没有（她未另行说明）。 12/17 20:08 GMT 左右提交：银行账户=Yes，NI=没有，担保=需要，工作权利=其他有权工作的许可（说明持 Student visa 至 2027-01-11、Graduate visa 至 2029 年 4 月，将来需要担保）；确认页 “Application Submitted / Your application has been received!”。",
+      "updated": "2026-12-21",
+      "notes": "12/10 经 Bright Network 找到（Knightsbridge 为主，常去 Hammersmith 和 Thatcham 仓库；2027 年 9 月入职；周日至周六任选 5 天、7:00–23:00 排班；2:1 及以上；未写签证要求）。12/10 已在 Harrods Workday 建账号，填好个人信息并上传 CV，停在第 3 页 Application Questions，未提交：等 Byr 确认英国工作权利、是否持签证工作、是否需要担保、英国银行账户、NI 号码、是否被解雇过。 12/11 Byr 回复被解雇=No；英国银行账户、NI 号码仍待确认。 12/17 19:48 GMT Byr 微信回复「1 有」，按当晚待办顺序理解为：有英国银行账户；NI 按已存资料为没有（她未另行说明）。 12/17 20:08 GMT 左右提交：银行账户=Yes，NI=没有，担保=需要，工作权利=其他有权工作的许可（说明持 Student visa 至 2027-01-11、Graduate visa 至 2029 年 4 月，将来需要担保）；确认页 “Application Submitted / Your application has been received!”。 12/21 收到邮件通知简历初筛未通过。",
       "history": [
         {
           "date": "2026-12-17",
           "time": "20:08",
           "text": "提交申请，确认页显示已收到"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "00:14",
+          "text": "收到 Harrods 邮件通知，简历初筛未通过，不再推进后续流程"
         }
       ]
     }
