@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T10:16:18+00:00",
+  "updatedAt": "2026-12-21T13:41:25+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2342,6 +2342,20 @@
         "due": "2027-03-31"
       },
       "url": "https://inverto.dvinci-hr.com/en/p/homepage_en/jobs/28/associate-consultant-in-procurement-supply-chain-management"
+    },
+    {
+      "id": "ricoh-europe-commercial-grad",
+      "company": "Ricoh Europe",
+      "role": "Commercial Graduate（London，13个月商业轮岗，Job ID RE02886）",
+      "city": "London",
+      "deadline": "",
+      "status": "待确认",
+      "notes": "12/21 在 Hunt UK Visa Sponsors / Ricoh 官网找到（12/17 发布，伦敦，13 个月固定期限商业轮岗项目，覆盖 Ricoh Capital 与 Strategic Alliances，无编程/驾照/国籍/不担保限制）。已在官网完成第 1 步（上传 CV、基本信息、隐私同意），第 2 步卡在必填工作资格题「Do you have eligibility to work in the location where the role is based?」（Yes / No），按规则暂缓未提交待 Byr 确认（顺便确认 relocate/commute）。（12/21 微信发送失败 ret=-2，已加入 pending-sends.json 待补发）",
+      "nextStep": {
+        "action": "等 Byr 确认工作资格题（Do you have eligibility to work in the location where the role is based? Yes/No）及 relocate/commute 后补完第 2–3 步并提交 Ricoh Europe",
+        "due": ""
+      },
+      "url": "https://careersatricoh.com/gb/en/job/RE02886/Commercial-Graduate"
     }
   ],
   "reviews": [],
