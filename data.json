@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T09:33:15+00:00",
+  "updatedAt": "2026-12-21T10:16:18+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -1575,17 +1575,22 @@
       "city": "London",
       "channel": "官网",
       "applied": "2026-11-20",
-      "stage": "已投递",
+      "stage": "未通过",
       "next": "",
       "nextDate": "",
       "nextTime": "",
-      "updated": "2026-11-20",
-      "notes": "11/20 通过 Workday 官网投递（TargetJobs 发现），2027年9月入职，伦敦总部；页面状态 Review，暂无测评/视频要求",
+      "updated": "2026-12-21",
+      "notes": "11/20 通过 Workday 官网投递（TargetJobs 发现），2027年9月入职，伦敦总部；页面状态 Review，暂无测评/视频要求；12/21 收到邮件通知未通过初筛",
       "history": [
         {
           "date": "2026-11-20",
           "time": "21:35",
           "text": "已提交申请（Workday R7373），状态 Review"
+        },
+        {
+          "date": "2026-12-21",
+          "time": "10:08",
+          "text": "收到 Synthomer 邮件通知，申请未通过，不再推进后续流程"
         }
       ]
     },
