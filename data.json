@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T13:41:25+00:00",
+  "updatedAt": "2026-12-21T21:30:43+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2356,6 +2356,20 @@
         "due": ""
       },
       "url": "https://careersatricoh.com/gb/en/job/RE02886/Commercial-Graduate"
+    },
+    {
+      "id": "pkf-littlejohn-tax-tp-2027",
+      "company": "PKF Littlejohn",
+      "role": "Tax Associate - Transfer Pricing 2027 - London（0609，Vacancy 627）",
+      "city": "London",
+      "deadline": "",
+      "status": "待确认",
+      "notes": "12/21 在 Bright Network 找到（伦敦，永久全职，2027年8月入职，滚动截止，无编程/驾照/国籍/不担保限制）。打开官网第 1 页即卡在必填签证题「Do you require sponsorship to work in the UK now or at any point during the next three years?」（Yes / No），因涉及「现在或未来三年内」，按规则暂缓未提交待 Byr 确认；同时顺便确认 2027年8月入职及 IGCSE ESL 6 分对应 GCSE English Language 6+ 要求。（12/21 微信发送失败 ret=-2，已加入 pending-sends.json 待补发）",
+      "nextStep": {
+        "action": "等 Byr 确认签证题（now or at any point during the next three years: Yes/No）及是否继续投递后填写并提交 PKF Littlejohn",
+        "due": ""
+      },
+      "url": "https://opportunities.pkf-l.com/jobs/vacancy/627/questions/1/"
     }
   ],
   "reviews": [],
