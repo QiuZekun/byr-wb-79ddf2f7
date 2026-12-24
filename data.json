@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T09:25:30+00:00",
+  "updatedAt": "2026-12-24T19:20:29+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -173,12 +173,23 @@
       "city": "",
       "channel": "官网",
       "applied": "2026-10-18",
-      "stage": "已投递",
+      "stage": "未通过",
       "next": "",
       "nextDate": "",
       "nextTime": "",
-      "updated": "2026-10-18",
-      "notes": "状态：In Consideration"
+      "updated": "2026-12-23",
+      "notes": "状态：In Consideration 12/23 收到邮件，经审核后决定推进其他更符合要求的候选人。",
+      "history": [
+        {
+          "date": "2026-10-18",
+          "text": "提交申请，收到确认邮件"
+        },
+        {
+          "date": "2026-12-23",
+          "time": "08:02",
+          "text": "收到 Salesforce 邮件，Sales Strategy Graduate 申请未通过"
+        }
+      ]
     },
     {
       "id": "gart",
