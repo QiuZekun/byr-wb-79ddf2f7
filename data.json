@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T19:20:29+00:00",
+  "updatedAt": "2026-12-25T21:30:38+00:00",
   "timezone": "Europe/London",
   "apps": [
     {
@@ -2407,6 +2407,20 @@
         "due": ""
       },
       "url": "https://opportunities.pkf-l.com/jobs/vacancy/627/questions/1/"
+    },
+    {
+      "id": "bnp-paribas-gm-product-marketing-2027",
+      "company": "BNP Paribas",
+      "role": "London – Long Term Internship 2027 – Global Markets Product Marketing Analyst（18个月长期实习，jobId 118698）",
+      "city": "London",
+      "deadline": "",
+      "status": "待确认",
+      "notes": "12/25 在 BNP Paribas 官网找到（12/24 新发布，伦敦，18 个月带薪长期实习，Global Markets 产品市场分析，无编程/驾照/国籍/不担保限制，法语仅为加分项）。已在 bwelcome.hr.bnpparibas 上传 CV 进入第 2 步注册页，卡在必填自由文本签证题「Do you have the right to work in the country of the role? Please specify if visa sponsorship is required *」，按规则暂缓未提交待 Byr 确认；同时顺便确认数据共享范围单选及 Ban the Box 背调同意题。（12/25 微信发送失败 ret=-2，已加入 pending-sends.json 待补发）",
+      "nextStep": {
+        "action": "等 Byr 确认工作权与签证担保自由文本题（Do you have the right to work in the country of the role? Please specify if visa sponsorship is required）及数据共享/背调选项后完成注册并提交 BNP Paribas",
+        "due": ""
+      },
+      "url": "https://careers.cib.bnpparibas/jobs/london-long-term-internship-2027-global-markets-product-marketing-analyst/"
     }
   ],
   "reviews": [],
